@@ -1,0 +1,42 @@
+{
+  "id": "gen-1770464533-mELuenvkkce2NI16ftcw",
+  "provider": "Arcee AI",
+  "model": "arcee-ai/trinity-large-preview:free",
+  "object": "chat.completion",
+  "created": 1770464533,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Hello! I'm AFM, the Arcee Foundational Model. It's great to meet you! How can I assist you today?",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 16,
+    "completion_tokens": 27,
+    "total_tokens": 43,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
